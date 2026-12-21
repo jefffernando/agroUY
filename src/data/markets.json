@@ -2,8 +2,8 @@
   "source": {
     "name": "Instituto Nacional de Carnes (INAC) · Sitio del Ganadero",
     "url": "https://sitiodelganadero.inac.uy/com.inacsitioganadero.publico.sitio.home?CardId=0",
-    "updatedAt": "2026-12-16",
-    "sourceUpdatedLabel": "14/12/26"
+    "updatedAt": "2026-12-21",
+    "sourceUpdatedLabel": "21/12/26"
   },
   "indicators": [
     {
@@ -16,9 +16,9 @@
     {
       "id": "faena-semanal-bovinos",
       "title": "Faena Semanal de Bovinos",
-      "value": "37.299",
+      "value": "50.313",
       "unit": "cabezas",
-      "period": "06/12/2026 al 12/12/2026"
+      "period": "13/12/2026 al 19/12/2026"
     }
   ]
 }
