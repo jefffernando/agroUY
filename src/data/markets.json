@@ -2,16 +2,16 @@
   "source": {
     "name": "Instituto Nacional de Carnes (INAC) · Sitio del Ganadero",
     "url": "https://sitiodelganadero.inac.uy/com.inacsitioganadero.publico.sitio.home?CardId=0",
-    "updatedAt": "2026-12-21",
+    "updatedAt": "2026-12-23",
     "sourceUpdatedLabel": "21/12/26"
   },
   "indicators": [
     {
       "id": "novillo-4ta-balanza",
       "title": "Precio Novillo 4ta. Balanza",
-      "value": "5,86",
+      "value": "5,83",
       "unit": "USD/kg",
-      "period": "06/12/2026 al 12/12/2026"
+      "period": "13/12/2026 al 19/12/2026"
     },
     {
       "id": "faena-semanal-bovinos",
